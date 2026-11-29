@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Palatino, serif;
+
+  --color-bg: #f3f6f3;
+  --color-surface: #ffffff;
+  --color-ink: #10241c;
+  --color-muted: #5c6f64;
+  --color-line: #d5e0d8;
+  --color-primary: #0e3d2e;
+  --color-primary-fg: #f4faf6;
+  --color-primary-soft: #e5f2eb;
+  --color-danger: #8f2d2d;
+  --color-danger-soft: #f8e8e8;
+
+  --radius-card: 1rem;
+}
+
+@utility nav-pad {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-primary-soft);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
